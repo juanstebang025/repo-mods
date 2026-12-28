@@ -1,0 +1,12 @@
+{
+  "cliente": { "version": "1.0.0", "url": "https://raw.githubusercontent.com/juanstebang025/repo-mods/main/ClienteREPO.exe", "sha256": "41091379c4e03bd4b0e8a201d8ce064e4ec9854f72a63fa91816858923298927" },
+  "mods": [
+    { "id": "BepInEx-BepInExPack", "version": "5.4.2305", "url": "https://thunderstore.io/package/download/BepInEx/BepInExPack/5.4.2305/", "sha256": "f99b6302b6bdca5bab26f275c261cca448b29bbac34eaa5cbebb42c4246fb244" },
+    { "id": "Zichen-GameTools", "version": "1.1.2", "url": "https://thunderstore.io/package/download/Zichen/GameTools/1.1.2/", "sha256": "1caab865571561723ed63dae00ef24653db70962840430930fbb1924102e9929" },
+    { "id": "NEDOSTUPN0-REPONativeUltrawide", "version": "1.1.1", "url": "https://thunderstore.io/package/download/NEDOSTUPN0/REPONativeUltrawide/1.1.1/", "sha256": "d4ae4ed7f64c021eb1564aabec7970d59e8860628016de31b5a15b19241431e0" },
+    { "id": "Vippy-SharedUpgradesPlus", "version": "1.7.2", "url": "https://thunderstore.io/package/download/Vippy/SharedUpgradesPlus/1.7.2/", "sha256": "28a918574379a9124fef5ce17ca0d41116f97b7b42574f1c250c9638c7fee77f" },
+    { "id": "REPOModding-MenuLib", "version": "2.7.0", "url": "https://thunderstore.io/package/download/REPOModding/MenuLib/2.7.0/", "sha256": "fc949c0fe58307008825881c09f610b074b429cf92e32aff7cbb1da6519555b8" },
+    { "id": "REPOModding-REPOConfig", "version": "1.4.0", "url": "https://thunderstore.io/package/download/REPOModding/REPOConfig/1.4.0/", "sha256": "145302dbd61f2505c3a55681cf176847b5fc4133059323daa23ad92bf062c063" },
+    { "id": "Unknown-NarradorClaude", "version": "0.2.0", "url": "https://raw.githubusercontent.com/juanstebang025/repo-mods/main/mods/Unknown-NarradorClaude-0.2.0-2c7001d4.zip", "sha256": "2c7001d41522776644c4c26421a6cd39c5400faf89f4f6375e0fb179c688630f", "contenido": "620170fb8bb285541a9e604f260da95a04a455e3a01dfffabb739e359e650a7e" }
+  ]
+}
