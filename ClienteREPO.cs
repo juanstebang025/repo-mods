@@ -18,7 +18,7 @@ using System.Windows.Forms;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("Cliente de mods R.E.P.O.")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
 
 public class Aviso : Exception { public Aviso(string m) : base(m) { } }
 
@@ -298,8 +298,9 @@ public static class Nucleo
         if (File.Exists(yo + ".viejo")) File.Delete(yo + ".viejo");
         File.Move(yo, yo + ".viejo");
         try { File.Move(yo + ".nuevo", yo); } catch { File.Move(yo + ".viejo", yo); throw; }
-        Process.Start(yo);
-        return true;
+        // Si Windows bloquea la version nueva, se vuelve a la que ya funcionaba.
+        try { Process.Start(yo); return true; }
+        catch (System.ComponentModel.Win32Exception) { File.Delete(yo); File.Move(yo + ".viejo", yo); return false; }
     }
 
     // ---- Anfitrion ----
