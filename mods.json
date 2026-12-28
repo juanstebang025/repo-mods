@@ -1,5 +1,5 @@
 {
-  "cliente": { "version": "1.0.0", "url": "https://raw.githubusercontent.com/juanstebang025/repo-mods/main/ClienteREPO.exe", "sha256": "41091379c4e03bd4b0e8a201d8ce064e4ec9854f72a63fa91816858923298927" },
+  "cliente": { "version": "1.0.1", "url": "https://raw.githubusercontent.com/juanstebang025/repo-mods/main/ClienteREPO.exe", "sha256": "2010901418e58c1d8b74601f3fde2a14e61c86e65517ca8e98db24b77e0f6b60" },
   "mods": [
     { "id": "BepInEx-BepInExPack", "version": "5.4.2305", "url": "https://thunderstore.io/package/download/BepInEx/BepInExPack/5.4.2305/", "sha256": "f99b6302b6bdca5bab26f275c261cca448b29bbac34eaa5cbebb42c4246fb244" },
     { "id": "Zichen-GameTools", "version": "1.1.2", "url": "https://thunderstore.io/package/download/Zichen/GameTools/1.1.2/", "sha256": "1caab865571561723ed63dae00ef24653db70962840430930fbb1924102e9929" },
